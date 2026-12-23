@@ -1,185 +1,149 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gelo Rudge | O Gelo Forte do ABC</title>
-  <link rel="stylesheet" href="style.css">
+  <!-- Fontes mais modernas e apresentáveis -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- Cabeçalho / Navegação -->
-  <header class="navbar">
-    <div class="container nav-content">
-      <a href="#inicio" class="logo">Gelo <span>Rudge</span></a>
-      <nav>
-        <ul class="nav-links">
-          <li><a href="#inicio">Início</a></li>
-          <li><a href="#institucional">Missão e Valores</a></li>
-          <li><a href="#segmentos">Onde Atendemos</a></li>
-          <li><a href="#localizacao">Localização</a></li>
-          <li><a href="https://www.instagram.com/gelorudge/" target="_blank" rel="noopener noreferrer">@gelorudge</a></li>
-          <li><a href="#contato" class="btn-nav">Pedir Orçamento</a></li>
-        </ul>
+  <!-- Cabeçalho -->
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="#inicio" class="brand">Gelo <span>Rudge</span></a>
+
+      <nav class="main-nav">
+        <a href="#inicio">Início</a>
+        <a href="#identidade">Missão e Valores</a>
+        <a href="#atendimento">Onde Atendemos</a>
+        <a href="#localizacao">Localização</a>
+        <a href="https://www.instagram.com/gelorudge/" target="_blank" rel="noopener noreferrer">@gelorudge</a>
+        <a href="https://wa.me/5511910702505?text=Ol%C3%A1%2C%20gostaria%20de%20pedir%20um%20or%C3%A7amento%20da%20Gelo%20Rudge." target="_blank" rel="noopener noreferrer" class="btn-nav">Pedir Orçamento</a>
       </nav>
     </div>
   </header>
 
-  <!-- Seção Principal (Hero) -->
-  <section id="inicio" class="hero">
-    <div class="hero-overlay">
+  <main>
+    <!-- Hero com fundo azul em degradê leve (sem imagens) -->
+    <section id="inicio" class="hero">
       <div class="container hero-content">
         <span class="badge">Rudge Ramos • São Bernardo do Campo - SP</span>
-        <h1>Gelo de alta qualidade,<br>higiene e agilidade na entrega</h1>
-        <p>Produção e fornecimento para bares, restaurantes, eventos e residências no ABC Paulista.</p>
+        <h1>Gelo de alta qualidade, higiene e agilidade na entrega</h1>
+        <p class="hero-subtitle">
+          Produção e fornecimento para bares, restaurantes, eventos e residências no ABC Paulista.
+        </p>
+
         <div class="hero-info">
-          <span><strong>Funcionamento:</strong> Seg. a Sáb., das 08h às 17h</span>
-          <span><strong>Instagram:</strong> <a href="https://www.instagram.com/gelorudge/" target="_blank" rel="noopener noreferrer">@gelorudge</a></span>
+          <p><strong>Funcionamento:</strong> Seg. a Sáb., das 08h às 17h</p>
+          <p><strong>Instagram:</strong> <a href="https://www.instagram.com/gelorudge/" target="_blank" rel="noopener noreferrer">@gelorudge</a></p>
         </div>
+
         <div class="hero-buttons">
-          <a href="https://api.whatsapp.com/send?phone=5511910702505&text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido%20ou%20or%C3%A7amento%20com%20a%20Gelo%20Rudge." target="_blank" rel="noopener noreferrer" class="btn-primary">Falar no WhatsApp</a>
-          <a href="#institucional" class="btn-secondary">Conhecer a Empresa</a>
+          <a href="https://wa.me/5511910702505?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20da%20Gelo%20Rudge." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">Falar no WhatsApp</a>
+          <a href="#identidade" class="btn btn-outline">Conhecer a Empresa</a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Missão, Visão e Valores -->
-  <section id="institucional" class="section">
-    <div class="container">
-      <h2 class="section-title">Nossa Identidade</h2>
-      <div class="grid-2">
-        <div class="card highlight-card">
-          <h3>Nossa Missão</h3>
-          <p>Produzir e fornecer gelo de alta qualidade, com higiene, segurança e eficiência, garantindo a satisfação dos nossos clientes e contribuindo para bons momentos em bares, restaurantes, eventos e residências.</p>
-        </div>
-        <div class="card highlight-card">
-          <h3>Nossa Visão</h3>
-          <p>Ser reconhecida como uma marca de referência em qualidade, confiança e atendimento no mercado de gelo do ABC Paulista, conquistando a preferência dos clientes e crescendo de forma sustentável.</p>
+    <!-- Nossa Identidade -->
+    <section id="identidade" class="section">
+      <div class="container">
+        <h2 class="section-title">Nossa Identidade</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Qualidade e Higiene</h3>
+            <p>Cuidado rigoroso na produção e no armazenamento para entregar gelo limpo e pronto para consumo.</p>
+          </article>
+          <article class="card">
+            <h3>Agilidade na Entrega</h3>
+            <p>Atendimento rápido no ABC Paulista para manter seu bar, restaurante ou evento sempre abastecido.</p>
+          </article>
+          <article class="card">
+            <h3>Compromisso Local</h3>
+            <p>Base em Rudge Ramos, São Bernardo do Campo, com atendimento direto e fácil pelo WhatsApp.</p>
+          </article>
         </div>
       </div>
+    </section>
 
-      <!-- Nossos Valores encurtados lado a lado -->
-      <h3 class="subsection-title">Nossos Valores</h3>
-      <div class="valores-row">
-        <div class="valor-chip">
-          <h4>Qualidade</h4>
-          <p>Produto de excelência.</p>
-        </div>
-        <div class="valor-chip">
-          <h4>Higiene e Segurança</h4>
-          <p>Cuidado em cada etapa.</p>
-        </div>
-        <div class="valor-chip">
-          <h4>Comprometimento</h4>
-          <p>Responsabilidade com clientes.</p>
-        </div>
-        <div class="valor-chip">
-          <h4>Confiança</h4>
-          <p>Relações transparentes.</p>
-        </div>
-        <div class="valor-chip">
-          <h4>Agilidade</h4>
-          <p>Entregas eficientes.</p>
-        </div>
-        <div class="valor-chip">
-          <h4>Respeito</h4>
-          <p>Valorização das pessoas.</p>
-        </div>
-        <div class="valor-chip">
-          <h4>Empreendedorismo</h4>
-          <p>Inovação e evolução.</p>
+    <!-- Onde Atendemos (com blocos organizados) -->
+    <section id="atendimento" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Onde Atendemos</h2>
+        <p class="section-subtitle">
+          Fornecemos gelo com pontualidade para estabelecimentos e ocasiões em Rudge Ramos, São Bernardo do Campo e todo o ABC Paulista.
+        </p>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <h3>Bares e Restaurantes</h3>
+            <p>Abastecimento contínuo e pontual para o dia a dia do seu estabelecimento.</p>
+          </article>
+          <article class="service-card">
+            <h3>Adegas e Comércios</h3>
+            <p>Estoque reforçado para atender seus clientes nos fins de semana e feriados.</p>
+          </article>
+          <article class="service-card">
+            <h3>Eventos e Festas</h3>
+            <p>Atendimento sob encomenda para casamentos, aniversários e confraternizações.</p>
+          </article>
+          <article class="service-card">
+            <h3>Residências</h3>
+            <p>Praticidade para o seu churrasco ou encontro em casa com entrega rápida.</p>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Segmentos Atendidos -->
-  <section id="segmentos" class="section bg-light">
-    <div class="container">
-      <h2 class="section-title">Soluções para Cada Necessidade</h2>
-      <p class="section-subtitle">Atendimento ágil e pontual de segunda a sábado, das 08h às 17h</p>
-      <div class="grid-4">
-        <div class="card">
-          <h3>Bares e Adega</h3>
-          <p>Fornecimento contínuo e programado para manter o seu estoque sempre abastecido nos horários de pico.</p>
-        </div>
-        <div class="card">
-          <h3>Restaurantes</h3>
-          <p>Gelo puro e cristalino dentro das normas sanitárias para conservação e bebidas.</p>
-        </div>
-        <div class="card">
-          <h3>Eventos e Festas</h3>
-          <p>Entregas sob medida para casamentos, confraternizações, churrascos e eventos corporativos.</p>
-        </div>
-        <div class="card">
-          <h3>Residências</h3>
-          <p>Praticidade e rapidez para receber amigos e família sem se preocupar em faltar gelo.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Localização, Horário e Redes Sociais -->
-  <section id="localizacao" class="section">
-    <div class="container">
-      <h2 class="section-title">Onde Estamos e Horário</h2>
-      <p class="section-subtitle">Rua Madeira, 142 — Rudge Ramos, São Bernardo do Campo - SP</p>
-
-      <div class="location-grid">
-        <div class="info-box">
-          <h3>Endereço</h3>
-          <p>Rua Madeira, 142<br>Rudge Ramos, São Bernardo do Campo - SP</p>
-
-          <h3>Horário de Funcionamento</h3>
-          <p>Segunda a sábado, das 08h às 17h</p>
-
-          <h3>Instagram</h3>
-          <p><a href="https://www.instagram.com/gelorudge/" target="_blank" rel="noopener noreferrer" class="insta-link">@gelorudge</a></p>
-
-          <a href="https://www.google.com/maps/search/?api=1&query=Rua+Madeira,+142,+Rudge+Ramos,+Sao+Bernardo+do+Campo,+SP" target="_blank" rel="noopener noreferrer" class="btn-secondary btn-dark-outline">Abrir no Google Maps</a>
-        </div>
+    <!-- Localização com Mapa -->
+    <section id="localizacao" class="section">
+      <div class="container">
+        <h2 class="section-title">Localização</h2>
+        <p class="section-subtitle">
+          <strong>Rua Madeira, 142</strong> — Rudge Ramos, São Bernardo do Campo - SP<br />
+          Atendimento de segunda a sábado, das 08h às 17h.
+        </p>
 
         <div class="map-box">
           <iframe
-            title="Mapa da Gelo Rudge na Rua Madeira, 142 - Rudge Ramos, São Bernardo do Campo"
-            src="https://maps.google.com/maps?q=Rua%20Madeira%2C%20142%2C%20Rudge%20Ramos%2C%20S%C3%A3o%20Bernardo%20do%20Campo%20-%20SP&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            title="Mapa da Gelo Rudge"
+            src="https://maps.google.com/maps?q=Rua+Madeira,+142,+Rudge+Ramos,+S%C3%A3o+Bernardo+do+Campo+-+SP&t=&z=16&ie=UTF8&iwloc=&output=embed"
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
             allowfullscreen>
           </iframe>
         </div>
       </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="section cta-section">
+      <div class="container cta-content">
+        <h2>Precisa de gelo com entrega rápida no ABC?</h2>
+        <p>Atendimento de segunda a sábado, das 08h às 17h. Chame no WhatsApp ou acompanhe o Instagram.</p>
+        <div class="hero-buttons">
+          <a href="https://wa.me/5511910702505?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20da%20Gelo%20Rudge." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">WhatsApp</a>
+          <a href="https://www.instagram.com/gelorudge/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">Instagram @gelorudge</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p><strong>Gelo Rudge</strong> • Rua Madeira, 142, Rudge Ramos, São Bernardo do Campo - SP • Seg. a Sáb., 08h às 17h</p>
+      <p class="footer-links">
+        Instagram: <a href="https://www.instagram.com/gelorudge/" target="_blank" rel="noopener noreferrer">@gelorudge</a>
+      </p>
+      <p class="copyright">&copy; 2026 Gelo Rudge. Todos os direitos reservados.</p>
     </div>
-  </section>
+  </footer>
 
- <!-- Contato -->
-<section id="contato" class="section cta-section">
-  <div class="container cta-content">
-    <h2>Precisa de gelo com entrega rápida no ABC?</h2>
-    <p>Atendimento de segunda a sábado, das 08h às 17h. Chame no WhatsApp ou acompanhe o Instagram.</p>
-    <div class="hero-buttons">
-      <a href="https://wa.me/5511910702505?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20da%20Gelo%20Rudge." target="_blank" rel="noopener noreferrer" class="btn-primary">WhatsApp</a>
-      <a href="https://www.instagram.com/gelorudge/" target="_blank" rel="noopener noreferrer" class="btn-secondary">Instagram @gelorudge</a>
-    </div>
-
-    <figure class="mascote-box">
-      <img src="./foto-pet.png" alt="Mascote da Gelo Rudge" class="mascote-img" />
-    </figure>
-  </div>
-</section>
-
-<!-- Rodapé -->
-<footer>
-  <div class="container footer-content">
-    <p><strong>Gelo Rudge</strong> • Rua Madeira, 142, Rudge Ramos, São Bernardo do Campo - SP • Seg. a Sáb., 08h às 17h</p>
-    <p class="footer-links">
-      Instagram: <a href="https://www.instagram.com/gelorudge/" target="_blank" rel="noopener noreferrer">@gelorudge</a>
-    </p>
-    <p class="copyright">&copy; 2026 Gelo Rudge. Todos os direitos reservados.</p>
-  </div>
-</footer>
-
-<script src="script.js"></script>
 </body>
 </html>
