@@ -538,9 +538,10 @@ footer a:hover {
   .nav-links {
     display: none;
   }
-/* Colar no final do style.css */
 .mascote-box {
-  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+  margin: 24px auto 0;
   padding: 24px;
   max-width: 420px;
   width: 100%;
@@ -569,5 +570,7 @@ footer a:hover {
 
   .mascote-img {
     max-width: 220px;
+  }
+}
   }
 }
