@@ -538,39 +538,36 @@ footer a:hover {
   .nav-links {
     display: none;
   }
-/* ... todo o CSS que você já tinha antes ... */
-
-/* Fundo azul escuro com degradê suave no bloco do mascote */
+/* Colar no final do style.css */
 .mascote-box {
-  margin: 0;
+  margin: 0 auto;
   padding: 24px;
+  max-width: 420px;
+  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
   border-radius: 20px;
-  background: linear-gradient(160deg, #072647 0%, #0d3b6e 55%, #134e8a 100%);
+  background: linear-gradient(160deg, #072647 0%, #0d3b6e 60%, #134e8a 100%);
   box-shadow: 0 12px 28px rgba(7, 38, 71, 0.22);
 }
 
 .mascote-img {
+  display: block;
   width: 100%;
-  max-width: 300px;
+  max-width: 280px;
   height: auto;
   object-fit: contain;
-  border-radius: 12px;
 }
 
 @media (max-width: 768px) {
   .mascote-box {
     padding: 18px;
     border-radius: 16px;
+    max-width: 100%;
   }
 
   .mascote-img {
-    max-width: 230px;
-  }
-}
-  .hero h1 {
-    font-size: 1.85rem;
+    max-width: 220px;
   }
 }
